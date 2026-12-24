@@ -1,0 +1,49 @@
+{
+  "name": "second-brain",
+  "displayName": "Second Brain",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.19.0"
+  },
+  "description": "One memory across Grok, Claude, ChatGPT and Cursor, in your own Cloudflare account.",
+  "author": {
+    "name": "Rahil Pirani"
+  },
+  "homepage": "https://www.thesecondbrain.dev",
+  "repository": "https://github.com/rahilp/second-brain-plugin-grok",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "second brain",
+    "memory",
+    "ai memory",
+    "notes",
+    "recall",
+    "cloudflare",
+    "self-hosted",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "memory",
+    "productivity",
+    "self-hosted",
+    "mcp"
+  ],
+  "variables": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "SECOND_BRAIN_MCP_URL"
+    ],
+    "properties": {
+      "SECOND_BRAIN_MCP_URL": {
+        "type": "string",
+        "title": "Second Brain MCP URL",
+        "description": "Your Worker address ending in /mcp, for example https://second-brain.you.workers.dev/mcp. Don't have one? Set it up at https://www.thesecondbrain.dev. Don't enter your token here: you sign in on the next step."
+      }
+    }
+  },
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
