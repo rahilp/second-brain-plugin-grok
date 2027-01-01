@@ -6,7 +6,7 @@ Ask what you decided last month, save a preference once, and have it available i
 
 ## Before you install
 
-You need a Second Brain that is already running. If you don't have one, [set it up first](https://github.com/rahilp/second-brain-cloudflare#readme). This plugin only connects to it.
+You need a Second Brain that is already running. If you don't have one, [set it up first](https://www.thesecondbrain.dev). This plugin only connects to it.
 
 Have ready:
 
